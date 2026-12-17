@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "recallNumber": { "type": "string" },
+      "recallDate": { "type": "string" },
+      "title": { "type": "string" },
+      "productName": { "type": "string" },
+      "productType": { "type": "string" },
+      "unitsAffected": { "type": "string" },
+      "manufacturer": { "type": "string" },
+      "hazard": { "type": "string" },
+      "recallUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "CPSC Product Recalls Overview",
+      "transformation": {
+        "fields": ["recallNumber", "recallDate", "title", "productName", "productType", "unitsAffected", "manufacturer", "hazard", "recallUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "recallNumber": { "label": "Recall #", "format": "text" },
+          "recallDate": { "label": "Recall Date", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "productName": { "label": "Product", "format": "text" },
+          "productType": { "label": "Category", "format": "text" },
+          "unitsAffected": { "label": "Units Affected", "format": "text" },
+          "manufacturer": { "label": "Company / Brand", "format": "text" },
+          "hazard": { "label": "Hazard", "format": "text" },
+          "recallUrl": { "label": "CPSC Notice", "format": "link" }
+        }
+      }
+    }
+  }
+}

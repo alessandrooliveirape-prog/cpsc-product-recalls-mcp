@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US CPSC Product Recalls Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "CPSC Consumer Product Recalls",
+      "description": "Dataset items containing US CPSC product recalls, hazards, units affected, manufacturers, and official recall notices.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

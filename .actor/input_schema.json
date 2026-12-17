@@ -1,0 +1,52 @@
+{
+  "title": "US CPSC Product Recalls Input",
+  "description": "Query the official US CPSC SaferProducts REST API for consumer product recalls, hazards, units affected, and remedies.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Keyword Search (Optional)",
+      "type": "string",
+      "description": "Optional case-insensitive keyword matching recall title, product, hazard, or description (e.g., 'battery', 'fire', 'crib', 'bicycle').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "productName": {
+      "title": "Product Name Filter (Optional)",
+      "type": "string",
+      "description": "Optional CPSC product name filter (e.g., 'Power Bank', 'Stroller', 'Heater').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "manufacturer": {
+      "title": "Manufacturer / Brand Filter (Optional)",
+      "type": "string",
+      "description": "Optional manufacturer or brand filter.",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "dateFrom": {
+      "title": "Start Recall Date (YYYY-MM-DD, Optional)",
+      "type": "string",
+      "description": "Optional earliest recall date (YYYY-MM-DD). Defaults to 180 days ago if omitted.",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "dateTo": {
+      "title": "End Recall Date (YYYY-MM-DD, Optional)",
+      "type": "string",
+      "description": "Optional latest recall date (YYYY-MM-DD). Defaults to today if omitted.",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "maxItems": {
+      "title": "Max Recalls to Extract",
+      "type": "integer",
+      "description": "Maximum number of CPSC recall records to return (default 50, max 2000).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "cpsc-product-recalls-mcp",
+  "title": "US CPSC Consumer Product Recalls & Safety Intelligence",
+  "description": "Extract official US Consumer Product Safety Commission (CPSC) product recalls directly from the SaferProducts.gov REST API — recall numbers, dates, recalled products, units affected, manufacturers/retailers, fire/injury hazards, remedies, and official recall links. Fast, keyless, zero-proxy, and MCP-ready.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}
